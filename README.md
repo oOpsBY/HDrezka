@@ -42,6 +42,7 @@
 
 ### Вариант 1: Из официальных магазинов (рекомендуется)
 *   **🌐 Chrome Web Store:** [Установить из магазина](https://chromewebstore.google.com/detail/hdrezka-ratings-+-downloa/goaaikknplhcblailhpddpiogcmgphij)
+*   **🦊 Версия для Firefox:** [Установить из Firefox Add-ons Store](https://addons.mozilla.org/ru/firefox/addon/hdrezka-ratings-downloader/)
 
 ### Вариант 2: Ручная установка (режим разработчика)
 Если хотите протестировать самую свежую версию до официального релиза:
